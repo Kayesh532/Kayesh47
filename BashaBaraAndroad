@@ -1,5 +1,5 @@
 
-name: Bashabaraandroad
+name: BashaBaraAndroad
 
 on:
   workflow_dispatch:
@@ -32,10 +32,10 @@ jobs:
           unzip -q ./*.zip -d project_src
 
       - name: Build APK
-        run: gradle -p project_src/BashaBariAndroid --no-daemon assembleDebug
+        run: gradle -p project_src/BashaBaraAndroid --no-daemon assembleDebug
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: BashaBaraandroad-APK
-          path: project_src/BashaBariAndroid/app/build/outputs/apk/debug/app-debug.apk
+          name: BashaBaraAndroad-APK
+          path: project_src/BashaBaraAndroid/app/build/outputs/apk/debug/app-debug.apk
